@@ -1,7 +1,7 @@
 {
-  "versionCode": 340,
-  "versionName": "3.4",
-  "apk": "Hengshi-3.4.apk",
-  "sha256": "f0ae77a99dfc306112d45e3d93d6bc3c12325578a3955a5049931d2594fb680b",
-  "notes": "首页新增区间距离与数据提示。可选收盘系统通知、ETF 整手模拟和回撤修复分析。内置备用更新地址，支持下载进度和重试。"
+  "versionCode": 350,
+  "versionName": "3.5",
+  "apk": "Hengshi-3.5.apk",
+  "sha256": "3a182bb4ed249c78b71d4f7dabfb82a02e0f8ebd2899f7fda4dd5e9fd167bbec",
+  "notes": "预设更新优先使用 Gcore，自动比较多个地址的版本。下载失败或文件不完整时自动切换，并保留本地安装和自定义地址。"
 }
