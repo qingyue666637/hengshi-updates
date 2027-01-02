@@ -1,7 +1,7 @@
 {
-  "versionCode": 350,
-  "versionName": "3.5",
-  "apk": "Hengshi-3.5.apk",
-  "sha256": "3a182bb4ed249c78b71d4f7dabfb82a02e0f8ebd2899f7fda4dd5e9fd167bbec",
-  "notes": "预设更新优先使用 Gcore，自动比较多个地址的版本。下载失败或文件不完整时自动切换，并保留本地安装和自定义地址。"
+  "versionCode": 360,
+  "versionName": "3.6",
+  "apk": "Hengshi-3.6.apk",
+  "sha256": "d055d25f6bd7a293578420bec99964aaf7bac5443f5d94171953842eed00d4fd",
+  "notes": "新增样本外验证。用往年数据选阈值，下一年验证。支持等额定投对比、年度收益拆解、阈值热力图与稳定性分析。"
 }
